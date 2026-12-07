@@ -1,1 +1,34 @@
 ## 1. JS-GENERAL-T-BASICS-1
+
+### a) `"intomieli"`
+
+`"intomieli"` on merkkijono (string). Sen tunnistaa lainausmerkeistä.
+
+### b) `==`
+
+`==` tarkoittaa arvojen vertailua sen jälkeen, kun niiden tyypit on muunnettu.
+
+### c) `===`
+
+`===` tarkoittaa, että arvoja verrataan myös niiden tyyppien perusteella.
+
+### d) `"Se" + " " + "on" + " " + "totta" + "."`
+
+`"Se" + " " + "on" + " " + "totta" + "."` tarkoittaa merkkijonojen yhdistämistä. Tuloksena on merkkijono `"Se on totta."`
+
+### e) `var port = 3001; var currentPort = port || 3000;`
+
+Muuttujan `currentPort` arvo on `3001`. Operaattori `||` palauttaa vasemmanpuoleisen arvon, jos se on tosi.
+
+### f)
+
+```js
+var saldo = 0;
+if (saldo) {
+  console.log("Rahaa on");
+} else {
+  console.log("Rahaa ei ole");
+}
+```
+
+Konsoli tulostaa `"Rahaa ei ole"`. Muuttujan `saldo` arvo on `0`, ja `0` on JavaScriptissä epätosi (falsy). Siksi `if`-ehto ei toteudu ja suoritetaan `else`-haara.
