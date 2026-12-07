@@ -32,3 +32,17 @@ if (saldo) {
 ```
 
 Konsoli tulostaa `"Rahaa ei ole"`. Muuttujan `saldo` arvo on `0`, ja `0` on JavaScriptissä epätosi (falsy). Siksi `if`-ehto ei toteudu ja suoritetaan `else`-haara.
+
+## 2. JS-GENERAL-T-BASICS-2
+
+Koodi ei toimi kokonaan. Ensimmäinen `console.log` tulostaa `25`, mutta rivillä 4 tulee virhe `TypeError`, koska vakion (`const`) arvoa ei voi muuttaa. Virheen jälkeen ohjelma pysähtyy, joten viimeistä `console.log`-riviä ei suoriteta.
+
+Korjaus: muutetaan `const cNumber = 5;` muotoon `let cNumber = 5;`. Silloin muuttujan arvoa voi muuttaa.
+
+```js
+let number = 5;
+let cNumber = 5;
+console.log(number * cNumber);
+cNumber = 6;
+console.log(number * cNumber);
+```
