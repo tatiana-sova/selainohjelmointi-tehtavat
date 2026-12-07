@@ -46,3 +46,13 @@ console.log(number * cNumber);
 cNumber = 6;
 console.log(number * cNumber);
 ```
+
+## 3. JS-GENERAL-P-BASICS-1
+
+### a)
+
+Vastaus tiedostossa `kohta3a.js`.
+
+![Tulos alku](kuvat/kohta3a-alku.jpg)
+
+![Tulos loppu](kuvat/kohta3a-loppu.jpg)
