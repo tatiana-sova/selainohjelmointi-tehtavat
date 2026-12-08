@@ -61,25 +61,25 @@ Vastaus tiedostossa `kohta3a.js`.
 
 Vastaus tiedostossa `kohta3b.js`.
 
-![Tulos alku](kuvat/kohta3b.png)
+![Tulos](kuvat/kohta3b.png)
 
 
 ## 4. JS-GENERAL-P-BASICS-2
 
 Vastaus tiedostossa `kohta4_FizzBuzz.js`.
 
-![Tulos alku](kuvat/kohta4_osa1.png)
+![Tulos osa1](kuvat/kohta4_osa1.png)
 
-![Tulos alku](kuvat/kohta4_osa2.png)
+![Tulos osa2](kuvat/kohta4_osa2.png)
 
-![Tulos alku](kuvat/kohta4_osa3.png)
+![Tulos osa3](kuvat/kohta4_osa3.png)
 
 
-## 5. JS-GENERAL-T-BASICS-2
+## 5. JS-ARRAY-T-BASICS-2
 
 ### a) Can the same array contain numbers and objects at the same time?
 
-Kyllä. Sama taulukko voi sisältää numeroita ja olioita samaan aikaan.
+Kyllä. Sama taulukko voi sisältää lukuja ja olioita samaan aikaan.
 
 ### b) Give one example of an array method that modifies the array in place, and one example of a method that returns a modified copy of the array.
 
@@ -89,7 +89,11 @@ Metodi `slice(a, b)` ei muutta alkuperäistä taulukkoa. Se kopioi osan kohdasta
 
 ### c) When checking the length of an array, are you using a property or a method of the array?
 
-Kun tarkistan taulukon pituuden, käytän taulukon ominaisuutta.
+Kun tarkistan taulukon pituuden, käytän taulukon ominaisuutta `length`.
 
 
 ## 6. JS-ARRAY-P-ARRAY-PROPERTIES-1
+
+Vastaus tiedostossa `kohta6.js`.
+
+![Tulos](kuvat/kohta6.png)
