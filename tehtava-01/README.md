@@ -56,3 +56,20 @@ Vastaus tiedostossa `kohta3a.js`.
 ![Tulos alku](kuvat/kohta3a-alku.jpg)
 
 ![Tulos loppu](kuvat/kohta3a-loppu.jpg)
+
+### b)
+
+Vastaus tiedostossa `kohta3b.js`.
+
+![Tulos alku](kuvat/kohta3b.png)
+
+
+## 4. JS-GENERAL-P-BASICS-2
+
+Vastaus tiedostossa `kohta4_FizzBuzz.js`.
+
+![Tulos alku](kuvat/kohta4_osa1.png)
+
+![Tulos alku](kuvat/kohta4_osa2.png)
+
+![Tulos alku](kuvat/kohta4_osa3.png)
