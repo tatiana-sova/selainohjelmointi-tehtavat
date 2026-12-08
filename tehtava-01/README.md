@@ -73,3 +73,23 @@ Vastaus tiedostossa `kohta4_FizzBuzz.js`.
 ![Tulos alku](kuvat/kohta4_osa2.png)
 
 ![Tulos alku](kuvat/kohta4_osa3.png)
+
+
+## 5. JS-GENERAL-T-BASICS-2
+
+### a) Can the same array contain numbers and objects at the same time?
+
+Kyllä. Sama taulukko voi sisältää numeroita ja olioita samaan aikaan.
+
+### b) Give one example of an array method that modifies the array in place, and one example of a method that returns a modified copy of the array.
+
+Metodi `push(x)` muuttaa alkuperäistä taulukkoa. Se lisää x:n loppuun.
+
+Metodi `slice(a, b)` ei muutta alkuperäistä taulukkoa. Se kopioi osan kohdasta `a` kohtaan `b` (`b` ei mukana) ja palauttaa uuden taulukon.
+
+### c) When checking the length of an array, are you using a property or a method of the array?
+
+Kun tarkistan taulukon pituuden, käytän taulukon ominaisuutta.
+
+
+## 6. JS-ARRAY-P-ARRAY-PROPERTIES-1
