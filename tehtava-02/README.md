@@ -19,3 +19,17 @@ Vastaus tiedostoissa `kohta2.js` ja `kohta2.html`
 Vastaus tiedostoissa `kohta3.js` ja `kohta3.html`
 
 ![Tulos](kuvat/kohta3.jpg)
+
+## 4. JS-FUNCTION-T-UNDERSTAND-LIBRARY-FUNCTIONS-1 
+
+### a)
+
+URL: https://www.w3schools.com/js/js_array_methods.asp
+
+### b)
+
+Operaatio, joka muuttaa taulukkoa paikallaan, muuttaa alkuperäistä taulukkoa eikä luo uutta taulukkoa. Esimerkiksi `push`, `pop` ja `sort` muuttavat alkuperäistä taulukkoa.
+
+### c)
+
+Operaatio, joka palauttaa kopion taulukosta, ei muuta alkuperäistä taulukkoa eli sen sisältöä, vaan kaikki muutokset näkyvät uudessa taulukossa. Esimerkiksi `slice`, `toSpliced` ja `concat`.
