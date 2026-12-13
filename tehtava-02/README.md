@@ -10,7 +10,12 @@ Vastaus tiedostoissa `kohta1.js` ja `kohta1.html`
 
 Vastaus tiedostoissa `kohta2.js` ja `kohta2.html`
 
-![Tulos contains the number x"](kuvat/kohta2-contains_x.jpg)
+![Tulos contains the number x](kuvat/kohta2-contains_x.jpg)
 
 ![Tulos doesn't contain the number x](kuvat/kohta2-doesnt_contain_x.jpg)
 
+## 3. JS-FUNCTION-P-CONVERT-TO-MINUTE-FORMAT-1  
+
+Vastaus tiedostoissa `kohta3.js` ja `kohta3.html`
+
+![Tulos](kuvat/kohta3.jpg)
