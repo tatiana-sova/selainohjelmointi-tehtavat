@@ -33,3 +33,17 @@ Operaatio, joka muuttaa taulukkoa paikallaan, muuttaa alkuperäistä taulukkoa e
 ### c)
 
 Operaatio, joka palauttaa kopion taulukosta, ei muuta alkuperäistä taulukkoa eli sen sisältöä, vaan kaikki muutokset näkyvät uudessa taulukossa. Esimerkiksi `slice`, `toSpliced` ja `concat`.
+
+## 5. JS-OBJECT-P-BASICS-1
+
+### a), b), c) 
+
+Vastaus tiedostossa `kohta5.js`.
+
+### d)
+
+Vastaus tiedostossa `kohta5.js`.
+
+Ei. Kaksi oliota, joiden kaikki ominaisuudet ovat samat, ovat eri identiteettiä, jos ne on luotu erikseen (myös levityssyntaksilla kopioimalla). `===` ei vertaa olioiden sisältöä vaan sitä, onko kyse samasta oliosta. Sama identiteetti on vain silloin, kun kaksi muuttujaa viittaa samaan olioon, esimerkiksi `const b = a`.
+
+![Tulos](kuvat/kohta5.jpg)
