@@ -47,3 +47,9 @@ Vastaus tiedostossa `kohta5.js`.
 Ei. Kaksi oliota, joiden kaikki ominaisuudet ovat samat, ovat eri identiteettiä, jos ne on luotu erikseen (myös levityssyntaksilla kopioimalla). `===` ei vertaa olioiden sisältöä vaan sitä, onko kyse samasta oliosta. Sama identiteetti on vain silloin, kun kaksi muuttujaa viittaa samaan olioon, esimerkiksi `const b = a`.
 
 ![Tulos](kuvat/kohta5.jpg)
+
+## 6. JS-OBJECT-P-CONVERT-OUNCES-TO-GRAMS-1
+
+Vastaus tiedostossa `kohta6.js`.
+
+![Tulos](kuvat/kohta6.jpg)
