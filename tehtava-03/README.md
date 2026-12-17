@@ -1,8 +1,6 @@
 ## 1. JS-ERROR-T-ERROR-VS-IF-1 
 
-Käytän if-lausetta, kun tilanne on odotettu ja sille on järkevä tulos. Esimerkiksi tyhjä hakukenttä on normaali tilanne: silloin näytetään kaikki jäsenet.
-
-Heitän virheen, kun funktio ei voi tehdä tehtäväänsä eikä palauttaa järkevää tulosta, esimerkiksi kun pakollinen tieto puuttuu tai data on väärää muotoa. Virhe pysäyttää funktion heti ja kertoo kutsujalle selvästi, mikä meni pieleen. Jos palauttaisin sen sijaan jonkin oudon arvon (esim. NaN), virhe huomattaisiin vasta myöhemmin muualla ohjelmassa, ja sen syy olisi vaikea löytää. Kutsuja voi päättää try...catch-rakenteella, miten virhe käsitellään.
+Käytän if-lausetta, kun tilanne on odotettu osa normaalia toimintaa. Esimerkiksi tyhjä hakukenttä on odotettu tilanne, ja if-lauseella näytämme, millainen toiminnan tuloksen pitää olla. Virheenkäsittelyä käytetään silloin, kun funktio ei pysty tekemään tehtäväänsä, esimerkiksi kun data on väärää muotoa. Tässä tapauksessa käyttäjälle kerrotaan, mikä tarkalleen on virhe, jotta hän ei tee sitä seuraavalla funktion kutsukerralla.
 
 ## 2. JS-ERROR-P-LEAPYEAR-1
 
@@ -24,13 +22,7 @@ Vastaus tiedostoissa `kohta4.js` ja `kohta4.html`.
 
 ## 5. JS-ERROR-T-ERROR-COMPARE-FUNCTIONS-1 
 
-Kohta 2: try...catch isLeapYear-funktion sisällä. Funktio sekä huomaa virheen että käsittelee sen itse. Kutsujan ei tarvitse kirjoittaa try...catchia, joten funktiota on helppo käyttää. Haittapuoli on, että kutsuja ei saa tietää virheestä: funktio palauttaa undefined, ja virheen käsittelytapa (tulostus konsoliin) on lukittu funktion sisään.
-
-Kohta 3: virhe heitetään isLeapYearissa, käsitellään tryIsLeapYearissa. Virhe huomataan siellä, missä se syntyy, mutta käsitellään kutsujassa. isLeapYear pysyy yksinkertaisena ja sitä voi käyttää muuallakin, ja jokainen kutsuja voi päättää itse, miten virhe käsitellään (esim. konsoliin tai käyttäjälle sivulle). Tämä on joustavin tapa.
-
-Kohta 4: sekä tarkistus että käsittely tryIsLeapYearissa. isLeapYear vain laskee tuloksen eikä tarkista syötettä. Jos joku kutsuu sitä suoraan väärällä arvolla, virhettä ei tule, vaan funktio palauttaa väärän tuloksen. Tarkistus on erillään laskennasta, joten funktiota on helppo käyttää väärin.
-
-Yhteenveto: Paras tapa on yleensä kohta 3: virhe heitetään siellä, missä se huomataan, ja käsitellään siellä, missä tiedetään, mitä sille tehdään.
+Nämä kolme tapaa eroavat siinä, missä virhe huomataan ja missä se käsitellään. Ensimmäisessä tapauksessa isLeapYear-funktio sekä huomaa virheen että käsittelee sen itse, ja jos virhettä ei ole, se palauttaa tuloksen. Toisessa tapauksessa isLeapYear tarkistaa tiedot ja heittää virheen, mutta ei käsittele sitä: käsittely try...catch-rakenteella on erotettu omaan funktioonsa tryIsLeapYear. Kolmannessa tapauksessa isLeapYear-funktio on puhdas ja vain laskee tuloksen, ja tietojen tarkistus sekä virheiden käsittely on erotettu omaan funktioonsa tryIsLeapYear.
 
 ## 6. JS-REGEX-T-EXPLAIN-1  
 
