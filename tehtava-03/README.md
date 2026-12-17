@@ -28,19 +28,19 @@ Nämä kolme tapaa eroavat siinä, missä virhe huomataan ja missä se käsitell
 
 ### a) Miten säännölliset lausekkeet käyttävät syötteen? (Millä mekanismilla ne vastaavat toisiaan?)
 
-Regex käy merkkijonoa läpi vasemmalta oikealle. Se kokeilee kuviota ensin ensimmäisestä merkistä alkaen. Jos kuvio ei sovi, se siirtyy yhden merkin eteenpäin ja yrittää uudelleen. Kun kuvion osa sopii, ne merkit "käytetään" ja verrataan kuvion seuraavaa osaa. Jos jokin myöhempi osa ei sovi, se voi palata takaisin ja kokeilla toista vaihtoehtoa. Esimerkiksi /\d{5}/ löytää tekstistä "abc90100" viisi numeroa vasta, kun on ohittanut kirjaimet a, b ja c.
+Regex käy merkkijonoa läpi vasemmalta oikealle. Se kokeilee kuviota ensin ensimmäisestä merkistä alkaen. Jos kuvio ei sovi, se siirtyy yhden merkin eteenpäin ja yrittää uudelleen. Kun kuvion osa sopii, ne merkit "käytetään" ja verrataan kuvion seuraavaa osaa. Jos jokin myöhempi osa ei sovi, se voi palata takaisin ja kokeilla toista vaihtoehtoa. Esimerkiksi `/\d{5}/` löytää tekstistä `"abc90100"` viisi numeroa vasta, kun on ohittanut kirjaimet a, b ja c.
 
 ### b) Mitä säännöllisen lausekkeen osan ympärillä olevat sulkeet aiheuttavat?
 
-Sulut ryhmittelevät kuvion osan, jolloin toisto tai | koskee koko ryhmää: /^(ab)+$/ hyväksyy "ababab". Lisäksi sulut ottavat ryhmän osuman talteen, ja sen saa match-tuloksesta: "15.12.2026".match(/^(\d{2})\.(\d{2})\.(\d{4})$/) → m[1] on "15", m[2] on "12" ja m[3] on "2026".
+Sulut ryhmittelevät kuvion osan, jolloin toisto tai `|` koskee koko ryhmää: `/^(ab)+$/` hyväksyy `"ababab"`. Lisäksi sulut ottavat ryhmän osuman talteen, ja sen saa match-tuloksesta: `"15.12.2026".match(/^(\d{2})\.(\d{2})\.(\d{4})$/)` → `m[1]` on `"15"`, `m[2]` on `"12"` ja `m[3]` on `"2026"`.
 
 ### c) Mitä eroa on laiskalla ja ahneella matchingilla?
 
-Ahne toisto (+, *) ottaa niin monta merkkiä kuin mahdollista, laiska (+?, *?) niin vähän kuin mahdollista. Esimerkiksi tekstissä "<b>Hei</b>" ahne /<.+>/ löytää koko tekstin, koska se jatkaa viimeiseen >-merkkiin asti. Laiska /<.+?>/ löytää vain "<b>", koska se pysähtyy ensimmäiseen >-merkkiin.
+Ahne toisto (`+`, `*`) ottaa niin monta merkkiä kuin mahdollista, laiska (`+?`, `*?`) niin vähän kuin mahdollista. Esimerkiksi tekstissä `"<b>Hei</b>"` ahne `/<.+>/` löytää koko tekstin, koska se jatkaa viimeiseen `>`-merkkiin asti. Laiska `/<.+?>/` löytää vain `"<b>"`, koska se pysähtyy ensimmäiseen `>`-merkkiin.
 
 ### d) Milloin tarvitset RegExp-konstruktoria (new RegExp()) säännöllisen lausekkeen literaalin (/ /) sijaan?
 
-Literaali /.../ kirjoitetaan valmiiksi koodiin. Konstruktoria new RegExp(teksti, liput) tarvitaan, kun kuvio syntyy vasta ohjelman ajon aikana, esimerkiksi käyttäjän kirjoittamasta hakusanasta: new RegExp(word, "gi"). Merkkijonossa kenoviiva pitää kirjoittaa kahdesti ("\\d"), ja käyttäjän syötteen erikoismerkit kuten . tai + tulkitaan kuvion osiksi, ellei niitä escapeta.
+Literaali `/.../` kirjoitetaan valmiiksi koodiin. Konstruktoria `new RegExp(teksti, liput)` tarvitaan, kun kuvio syntyy vasta ohjelman ajon aikana, esimerkiksi käyttäjän kirjoittamasta hakusanasta: `new RegExp(word, "gi")`. Merkkijonossa kenoviiva pitää kirjoittaa kahdesti (`"\\d"`), ja käyttäjän syötteen erikoismerkit kuten `.` tai `+` tulkitaan kuvion osiksi, ellei niitä escapeta.
 
 ## 7. JS-REGEX-P-BUILD-REGISTER-NUMBER-1
 
