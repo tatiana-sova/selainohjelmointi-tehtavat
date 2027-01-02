@@ -56,6 +56,6 @@ Metodilla `catch(err => ...)`, yleensä ketjun lopussa. Se ottaa kiinni minkä t
 
 ## 6. JS-PROMISE-P-1
 
-Vastaus tiedostossa `example.js`.
+Vastaus tiedostoissa `example.js` ja `example.html`.
 
 ![Tulos](kuvat/kohta6.jpg)
